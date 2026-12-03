@@ -7524,6 +7524,15 @@
     "slug": "valentines_day_fibz_collection"
   },
   {
+    "name": "Vibe Coders: Genesis",
+    "type": "parent",
+    "ids": [
+      "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0"
+    ],
+    "slug": "vibe-coders-genesis",
+    "x": "OrdVibeHQ"
+  },
+  {
     "name": "Villagers",
     "type": "gallery",
     "id": "bee1003f87176f109665b76bae55053801c6ba003c94c0bd3fb5da80cf55c69ci0",
